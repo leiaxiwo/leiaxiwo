@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="316" viewBox="0 0 1000 316" role="img" aria-labelledby="title desc">
+  <title id="title">leiaxiwo — Midnight Atelier</title>
+  <desc id="desc">A quiet indigo night, silver crescent and orbital lines; build quietly, refine endlessly.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#121527"/><stop offset="0.58" stop-color="#24243E"/><stop offset="1" stop-color="#37344D"/>
+    </linearGradient>
+    <radialGradient id="halo"><stop stop-color="#C6CBDE" stop-opacity="0.28"/><stop offset="1" stop-color="#838093" stop-opacity="0"/></radialGradient>
+    <linearGradient id="moon" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FCF9FF"/><stop offset="1" stop-color="#B7B6D0"/></linearGradient>
+    <clipPath id="frame"><rect width="1000" height="316" rx="20"/></clipPath>
+    <mask id="crescent"><rect width="1000" height="316" fill="black"/><circle cx="806" cy="143" r="71" fill="white"/><circle cx="835" cy="119" r="69" fill="black"/></mask>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1000" height="316" fill="url(#sky)"/>
+    <circle cx="808" cy="143" r="174" fill="url(#halo)"/>
+    <rect x="12" y="12" width="976" height="292" rx="13" fill="none" stroke="#C6CBDE" stroke-opacity=".19"/>
+    <g fill="#D9D9EF">
+      <circle cx="625" cy="52" r="1.5" opacity=".65"/><circle cx="677" cy="111" r="1.2" opacity=".5"/><circle cx="745" cy="39" r="2" opacity=".75"/><circle cx="913" cy="62" r="1.9" opacity=".8"/><circle cx="956" cy="139" r="1" opacity=".5"/><circle cx="679" cy="224" r="1.7" opacity=".5"/><circle cx="875" cy="236" r="1.3" opacity=".7"/><circle cx="950" cy="229" r="2" opacity=".62"/><circle cx="568" cy="214" r="1.2" opacity=".48"/>
+    </g>
+    <g fill="none" stroke="#C6CBDE" opacity=".26">
+      <circle cx="808" cy="143" r="113"/><circle cx="808" cy="143" r="134" stroke-dasharray="2 8"/>
+      <ellipse cx="808" cy="143" rx="154" ry="42" transform="rotate(-26 808 143)"/>
+    </g>
+    <rect width="1000" height="316" fill="url(#moon)" mask="url(#crescent)"/>
+    <g fill="#F6F2FF"><path d="M904 103l3 8 8 3-8 3-3 8-3-8-8-3 8-3z" opacity=".9"/><path d="M702 164l2 5 5 2-5 2-2 5-2-5-5-2 5-2z" opacity=".75"/></g>
+    <path d="M510 316 602 273 671 285 740 250 821 274 886 245 1000 280V316Z" fill="#A9A7C4" opacity=".11"/>
+    <path d="M528 316 650 299 721 306 800 282 900 304 1000 278V316Z" fill="#0E1224" opacity=".65"/>
+    <g font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace">
+      <text x="64" y="65" fill="#B7B6D0" font-size="17" font-weight="600" letter-spacing="4.6">MIDNIGHT ATELIER</text>
+      <rect x="64" y="84" width="54" height="3" rx="1.5" fill="#C6CBDE"/>
+      <text x="64" y="255" fill="#B7B6D0" font-size="18" letter-spacing="2.2">CODE   ·   DESIGN   ·   CURIOSITY</text>
+    </g>
+    <text x="60" y="178" fill="#F3F2FA" font-family="'Segoe UI',Arial,sans-serif" font-weight="650" font-size="87" letter-spacing="-3.4">leiaxiwo</text>
+    <text x="66" y="219" fill="#DAD7E8" font-family="'Segoe UI',Arial,sans-serif" font-size="25">Build quietly. Refine endlessly.</text>
+  </g>
+</svg>
